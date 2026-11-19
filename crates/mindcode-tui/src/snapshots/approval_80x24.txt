@@ -1,0 +1,24 @@
+
+  /workspace/mindcode                                                Connected
+
+      run at the same time.                                                  │
+                                                                             │
+      let result = agent.run(task).await?;                                   │
+                                                                             ┃
+      Then I will run the checks and review the changes.                     ┃
+                                                                             ┃
+    ▸ Read Cargo.toml  Done                                                  ┃
+  ╭ Approval demo · 1 pending ───────────────╮                               ┃
+  │ Edit src/example.rs                      │                               ┃
+  │ ▸ +1 −1 · Proposed · relative…  Tab more │                               │
+  │                                          │                               │
+  │ › 1 Allow once                           │                               │
+  │   2 Allow edits for this session         │                               │
+  │   3 Reject once                          │                               │
+  ╰──────────────────────────────────────────╯
+  · Awaiting approval · 1 pending
+  ╭───────────────────────────────────────────── Draft kept · approval first ╮
+  │ ❯ 审批后继续，保留这份草稿。                                             │
+  ╰────────────────────────────────────────────────────────────── demo model ╯
+                                                                0K / 256K (0%)
+

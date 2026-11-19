@@ -1,0 +1,16 @@
+[package]
+name = "mindcode-runtime"
+version.workspace = true
+edition = "2021"
+
+[dependencies]
+mindcode-core = { path = "../mindcode-core" }
+async-trait = "0.1"
+futures = "0.3"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tokio = { version = "1", features = ["sync", "time", "macros", "rt"] }
+tokio-util.workspace = true
+
+[dev-dependencies]
+tokio = { version = "1", features = ["test-util", "rt-multi-thread"] }

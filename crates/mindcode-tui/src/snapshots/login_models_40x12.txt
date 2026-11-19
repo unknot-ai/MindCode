@@ -1,0 +1,12 @@
+ /workspace/mindcode          Connected
+  ╭─╮╭─╮
+  │ ╰╯ │  MindCode 0.3.2
+  ╵    ╵
+
+  /login  connect a model provider
+ ╭ Select model ──────────────────────╮
+ │ Search: reasoning                  │
+ │ › Reasoning model                  │
+ │ ↑↓ · ↵ · Esc back                  │
+ ╰────────────────────────────────────╯
+                         0K / 256K (0%)

@@ -1,0 +1,40 @@
+
+  /workspace/mindcode                                                                                        Connected
+
+
+    › Analyze this project, then verify the changes.
+  ╭ Approval · 1 pending ────────────────────────────────────────────────────╮
+  │ 编辑 src/example.rs                                                      │
+  │ +24 −24 · Proposed                                                     ┃ │
+  │  1    - let value_0 = 1;                                               ┃ │
+  │  2    - let value_1 = 1;                                               ┃ │at the same time.
+  │  3    - let value_2 = 1;                                               ┃ │
+  │  4    - let value_3 = 1;                                               ┃ │
+  │  5    - let value_4 = 1;                                               ┃ │
+  │  6    - let value_5 = 1;                                               ┃ │
+  │  7    - let value_6 = 1;                                               │ │
+  │  8    - let value_7 = 1;                                               │ │
+  │  9    - let value_8 = 1;                                               │ │
+  │ 10    - let value_9 = 1;                                               │ │
+  │ 11    - let value_10 = 1;                                              │ │
+  │ 12    - let value_11 = 1;                                              │ │
+  │ 13    - let value_12 = 1;                                              │ │
+  │ 14    - let value_13 = 1;                                              │ │
+  │ 15    - let value_14 = 1;                                              │ │
+  │ 16    - let value_15 = 1;                                              │ │
+  │ 17    - let value_16 = 1;                                              │ │
+  │ 18    - let value_17 = 1;                                              │ │
+  │ 19    - let value_18 = 1;                                              │ │
+  │ 20    - let value_19 = 1;                                              │ │
+  │ 21    - let value_20 = 1;                                              │ │
+  │                                                                          │
+  │   1 拒绝这一次                                                           │
+  │ › 2 允许这一次                                                           │
+  │   3 允许本会话                                                           │
+  ╰──────────────────────────────────────────────────────────────────────────╯
+  · Awaiting approval · 1 pending
+  ╭───────────────────────────────────────────────────────────────────────────────────── Draft kept · approval first ╮
+  │ ❯ 审批后继续，保留这份草稿。                                                                                     │
+  ╰────────────────────────────────────────────────────────────────────────────────────────────────────── demo model ╯
+                                                                                                        0K / 256K (0%)
+

@@ -1,0 +1,8 @@
+ /workspac…   Connected
+ MindCode 0.3.2
+ /login  connect a mode
+ ╭ Login ─────────────╮
+ │ › 1 OpenAI         │
+ │ ↑↓ · ↵ · Esc close │
+ ╰────────────────────╯
+         0K / 256K (0%)

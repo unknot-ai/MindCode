@@ -1,0 +1,12 @@
+ /workspace/mindcode          Connected
+   ▸ Read README.md  Running          │
+                                      │
+ ╭ Approval demo · 1 pending ─────────╮
+ │ Edit src/example.rs                │
+ │ ▸ +1 −1 · Proposed · re…  Tab more │
+ │                                    │
+ │ › 1 Allow once                     │
+ │   2 Allow edits for this session   │
+ │   3 Reject once                    │
+ ╰────────────────────────────────────╯
+                         0K / 256K (0%)

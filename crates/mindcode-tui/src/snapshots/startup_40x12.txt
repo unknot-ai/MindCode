@@ -1,0 +1,12 @@
+ /workspace/mindcode          Connected
+  ╭─╮╭─╮
+  │ ╰╯ │  MindCode 0.3.2
+  ╵    ╵
+
+  Enter a task to start
+  /help   commands, keys
+ · New session · / for commands
+ ╭────────────────────────────────────╮
+ │ ❯                                  │
+ ╰───────────────────── fixture-model ╯
+                         0K / 256K (0%)

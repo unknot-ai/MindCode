@@ -1,0 +1,8 @@
+ /workspac…   Connected
+ MindCode 0.3.2
+ Enter a task to start
+ · New session · / fo…
+ ╭────────────────────╮
+ │ ❯                  │
+ ╰───── fixture-model ╯
+         0K / 256K (0%)

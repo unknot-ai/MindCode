@@ -1,0 +1,12 @@
+ /workspace/mindcode          Connected
+   ─ Compacted · ~180K → 42K · 8.2s   │
+                                      │
+   ! Compaction failed; original co   ┃
+     ntext kept: Provider unavailab   ┃
+     le; retry later                  │
+                                      │
+ · Compaction failed; original contex…
+ ╭────────────────────────────────────╮
+ │ ❯ 保留草稿                         │
+ ╰───────────────────── fixture-model ╯
+                         0K / 256K (0%)

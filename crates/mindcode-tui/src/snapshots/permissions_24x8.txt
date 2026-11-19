@@ -1,0 +1,8 @@
+ /workspac…   Connected
+ MindCode 0.3.2
+ ╭ Permissions ───────╮
+ │ › ✓ ask_user     ┃ │
+ │     full_accept  │ │
+ │ ↑↓ Enter Esc       │
+ ╰────────────────────╯
+         0K / 256K (0%)

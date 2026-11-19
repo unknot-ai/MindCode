@@ -1,0 +1,12 @@
+ /workspace/mindcode          Connected
+  ╭─╮╭─╮
+  │ ╰╯ │  MindCode 0.3.2
+  ╵    ╵
+
+ ╭ Permissions ───────────────────────╮
+ │ › ✓ ask_user                       │
+ │     full_accept                    │
+ │     read_only                      │
+ │ ↑↓ Enter Esc                       │
+ ╰────────────────────────────────────╯
+               ask_user  0K / 256K (0%)

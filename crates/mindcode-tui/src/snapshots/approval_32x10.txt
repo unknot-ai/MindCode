@@ -1,0 +1,10 @@
+ /workspace/mindco…   Connected
+                              │
+ ╭ Approval demo · 1 pendi… ──╮
+ │ Edit src/example.rs        │
+ │ ▸ +1 −1 · Propo…  Tab more │
+ │                            │
+ │ › 1 Allow once           ┃ │
+ │   2 Allow edits for this │ │
+ ╰────────────────────────────╯
+                 0K / 256K (0%)

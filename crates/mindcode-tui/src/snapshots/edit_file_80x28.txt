@@ -1,0 +1,28 @@
+
+  /workspace/mindcode                                                Connected
+
+
+    › 请检查项目
+
+
+    ▾ Edit src/retry.rs  Done
+      +2 −1
+      1 1   fn retry() {
+      2   -     let limit = 1;
+        2 +     let limit = 3;
+        3 +     let delay_ms = 500;
+      3 4       println!("请求失败后会重试，保留已有设置");
+      4 5   }
+
+
+
+
+
+
+
+  ⠋ Working…                                                                0s
+  ╭────────────────────────────────────────── Enter queues · again sends now ╮
+  │ ❯                                                                        │
+  ╰─────────────────────────────────────────────────────────── fixture-model ╯
+                                                                0K / 256K (0%)
+

@@ -1,0 +1,16 @@
+ /workspac…   Connected
+     置开始。         │
+                      │
+   ▸ Read sr…  Done   │
+                      │
+                      ┃
+   › 待发送消息：验   ┃
+     证完成后再继续   ┃
+     下一步。         │
+                      │
+                      │
+ ⠋ Working…
+ ╭──── Enter queues … ╮
+ │ ❯                  │
+ ╰───── fixture-model ╯
+         0K / 256K (0%)

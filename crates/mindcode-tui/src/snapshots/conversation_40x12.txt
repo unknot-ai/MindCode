@@ -1,0 +1,12 @@
+ /workspace/mindcode          Connected
+                                      │
+   ▸ Run cargo test  Waiting          │
+                                      │
+   ▸ Edit src/example.rs  Failed      ┃
+                                      │
+ ⠋ Layout demo · fixed sample · Ctrl+…
+ ╭──── Enter queues · again sends now ╮
+ │ ❯ 继续检查工具并发与取消流程。     │
+ │   保留中文草稿 🦀                  │
+ ╰──────────────────────── demo model ╯
+                         0K / 256K (0%)

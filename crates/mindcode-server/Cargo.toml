@@ -1,0 +1,27 @@
+[package]
+name = "mindcode-server"
+version.workspace = true
+edition = "2021"
+
+[dependencies]
+time = { version = "0.3", features = ["formatting"] }
+mindcode-acp = { path = "../mindcode-acp" }
+mindcode-config = { path = "../mindcode-config" }
+mindcode-core = { path = "../mindcode-core" }
+mindcode-log = { path = "../mindcode-log" }
+mindcode-mcp = { path = "../mindcode-mcp" }
+mindcode-provider = { path = "../mindcode-provider" }
+mindcode-runtime = { path = "../mindcode-runtime" }
+mindcode-session = { path = "../mindcode-session" }
+mindcode-skill = { path = "../mindcode-skill" }
+mindcode-tools = { path = "../mindcode-tools" }
+mindcode-trace = { path = "../mindcode-trace" }
+agent-client-protocol.workspace = true
+tokio-util.workspace = true
+async-trait = "0.1"
+serde = "1"
+serde_json = "1"
+tokio = { version = "1", features = ["net", "rt", "sync", "time", "macros"] }
+
+[dev-dependencies]
+tokio = { version = "1", features = ["rt-multi-thread", "io-util", "test-util"] }

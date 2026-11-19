@@ -1,0 +1,27 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/mindcode-core",
+    "crates/mindcode-runtime",
+    "crates/mindcode-session",
+    "crates/mindcode-provider",
+    "crates/mindcode-tools",
+    "crates/mindcode-log",
+    "crates/mindcode-trace",
+    "crates/mindcode-config",
+    "crates/mindcode-auth",
+    "crates/mindcode-acp",
+    "crates/mindcode-server",
+    "crates/mindcode-skill",
+    "crates/mindcode-mcp",
+    "crates/mindcode-tui",
+    "crates/mindcode-cli",
+]
+exclude = ["third_party/mermaid-to-svg"]
+
+[workspace.package]
+version = "0.3.2"
+
+[workspace.dependencies]
+agent-client-protocol = { version = "=0.10.4", features = ["unstable_session_usage"] }
+tokio-util = { version = "0.7", features = ["compat"] }

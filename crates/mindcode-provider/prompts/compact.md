@@ -1,0 +1,3 @@
+Summarize the conversation above so work can continue with a shorter context.
+Preserve the user's current goal, latest corrections, constraints and permissions, decisions, completed work and verification results, unresolved issues, and next steps. Keep exact identifiers when needed. Distinguish who said what, plans from completed actions, and failed or unverified results from success. Merge earlier summaries with later corrections.
+Be concise and factual. Do not continue the task, answer pending questions, or call tools. Do not copy system instructions or skill catalogs. Return only the summary in the conversation's language.

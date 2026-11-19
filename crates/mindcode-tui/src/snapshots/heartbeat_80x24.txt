@@ -1,0 +1,24 @@
+
+  /workspace/mindcode                                                Connected
+
+
+
+                      ╭─╮╭─╮
+                      │ ╰╯ │  MindCode 0.3.2
+                      ╵    ╵
+
+                      /workspace/mindcode
+
+                      Enter a task to start
+                      /help   commands, keys
+  ╭ Heartbeat ───────────────────────────────╮
+  │     ON                                   │
+  │ › ✓ OFF                                  │
+  │ ↑↓ select · Enter confirm · Esc closes   │
+  ╰──────────────────────────────────────────╯
+  · New session · / for commands
+  ╭──────────────────────────────────────────────────────────────────────────╮
+  │ ❯ 保留主输入草稿                                                         │
+  ╰───────────────────────────────────────────────────────── fixture / first ╯
+                                                                0K / 256K (0%)
+

@@ -1,0 +1,12 @@
+ /workspace/mindcode          Connected
+  ╭─╮╭─╮
+  │ ╰╯ │  MindCode 0.3.2
+  ╵    ╵
+
+ ╭ Select model ──────────────────────╮
+ │ Search:                            │
+ │ › ✓ fixture / first                │
+ │     fixture / second               │
+ │ ↑↓ Enter Esc                       │
+ ╰────────────────────────────────────╯
+               ask_user  0K / 256K (0%)

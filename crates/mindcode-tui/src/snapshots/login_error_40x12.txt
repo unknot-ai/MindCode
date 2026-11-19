@@ -1,0 +1,12 @@
+ /workspace/mindcode          Connected
+  ╭─╮╭─╮
+  │ ╰╯ │  MindCode 0.3.2
+ ╭ Select model ──────────────────────╮
+ │ Unable to load models. Check your  │
+ │ connection and retry; your login h │
+ │ as been saved.                     │
+ │                                    │
+ │ › Retry loading models             │
+ │ ↵ · Tab error · Esc                │
+ ╰────────────────────────────────────╯
+                         0K / 256K (0%)

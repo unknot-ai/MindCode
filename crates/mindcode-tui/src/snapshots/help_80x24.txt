@@ -1,0 +1,24 @@
+
+  /workspace/mindcode                                                Connected
+
+      run at the same time.                                                  │
+                                                                             │
+  ╭ Commands and keys ───────────────────────────────────────────────────────╮
+  │ /help       Show commands and keys                                     ┃ │
+  │ /new        Start a new session                                        ┃ │
+  │ /status     Show session and model                                     ┃ │
+  │ /cancel     Cancel this turn                                           ┃ │
+  │ /exit       Close agent and quit                                       │ │
+  │ /approval   Preview an approval                                        │ │
+  │                                                                        │ │
+  │ /clear = /new    /quit = /exit                                         │ │
+  │                                                                        │ │
+  │ Type / to filter commands; ↑↓ to select; Tab to complete; Enter to run │ │
+  │ ↑↓ / PgUp/Dn scroll · Esc close                                          │
+  ╰──────────────────────────────────────────────────────────────────────────╯
+  ⠋ Layout demo · type /approval to preview an approval · 1 running · 1 wa… 0s
+  ╭────────────────────────────────────────── Enter queues · again sends now ╮
+  │ ❯                                                                        │
+  ╰────────────────────────────────────────────────────────────── demo model ╯
+                                                                0K / 256K (0%)
+

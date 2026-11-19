@@ -1,0 +1,12 @@
+ /workspace/mindcode          Connected
+   ▸ Read README.md  Running          │
+  ❯ /help      Show commands and keys
+    /new       Start a new session
+    /status    Show session and model
+    /cancel    Cancel this turn
+    /exit      Close agent and quit
+    /approval  Preview an approval
+ ╭──── Enter queues · again sends now ╮
+ │ ❯ /                                │
+ ╰──────────────────────── demo model ╯
+                         0K / 256K (0%)

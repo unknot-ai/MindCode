@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>{{heading}} · MindCode</title>
+  <link rel="icon" type="image/svg+xml" href="{{icon}}">
+  <style>
+    :root { color-scheme: light dark; color: #171918; background: #f5f5ef; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100svh; display: grid; place-items: center; padding: 32px 24px; font-family: ui-sans-serif, system-ui, sans-serif; }
+    main { width: 100%; max-width: 480px; padding: 16px 0 64px; }
+    .brand { display: block; margin: 0 0 36px -12px; width: 288px; max-width: 100%; }
+    .brand img { display: block; width: 100%; height: auto; }
+    h1 { margin: 0 0 16px; font-size: clamp(24px, 5vw, 32px); font-weight: 550; line-height: 1.2; letter-spacing: -.035em; }
+    p { max-width: 390px; margin: 0; color: #626660; font-size: 16px; line-height: 1.65; }
+    @media (prefers-color-scheme: dark) {
+      :root { color: #f5f5ef; background: #171918; }
+      p { color: #b0b5ac; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <picture class="brand">
+      <source media="(prefers-color-scheme: dark)" srcset="{{wordmark_light}}">
+      <img src="{{wordmark_dark}}" alt="MindCode" width="288" height="96">
+    </picture>
+    <h1>{{heading}}</h1>
+    <p>{{message}}</p>
+  </main>
+</body>
+</html>

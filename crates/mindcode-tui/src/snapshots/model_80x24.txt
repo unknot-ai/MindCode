@@ -1,0 +1,24 @@
+
+  /workspace/mindcode                                                Connected
+
+
+
+                      ╭─╮╭─╮
+                      │ ╰╯ │  MindCode 0.3.2
+                      ╵    ╵
+
+                      /workspace/mindcode
+
+                      Enter a task to start
+  ╭ Select model ────────────────────────────╮
+  │ Search:                                  │
+  │ › ✓ fixture / first                      │
+  │     fixture / second                     │
+  │ ↑↓ select · Enter confirm · Esc closes   │
+  ╰──────────────────────────────────────────╯
+  · New session · / for commands
+  ╭──────────────────────────────────────────────────────────────────────────╮
+  │ ❯                                                                        │
+  ╰───────────────────────────────────────────────────────── fixture / first ╯
+                                                      ask_user  0K / 256K (0%)
+

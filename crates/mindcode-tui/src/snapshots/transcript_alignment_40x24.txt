@@ -1,0 +1,24 @@
+ /workspace/mindcode          Connected
+
+   › 用户消息：请检查修改，并保留已
+     有的配置。
+
+
+     回复内容：正在检查长行换行、中
+     文和 Unicode 🦀，并确认所有消
+     息从同一位置开始。
+
+   ▸ Read src/main.rs  Done
+
+
+   › 待发送消息：验证完成后再继续下
+     一步。
+
+
+
+
+ ⠋ Working…
+ ╭──── Enter queues · again sends now ╮
+ │ ❯                                  │
+ ╰───────────────────── fixture-model ╯
+                         0K / 256K (0%)

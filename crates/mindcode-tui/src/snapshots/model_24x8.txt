@@ -1,0 +1,8 @@
+ /workspac…   Connected
+ MindCode 0.3.2
+ ╭ Select model ──────╮
+ │ Search:            │
+ │ › ✓ fixture / fir┃ │
+ │ Enlarge · Esc      │
+ ╰────────────────────╯
+         0K / 256K (0%)

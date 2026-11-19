@@ -1,0 +1,17 @@
+target/
+dist/
+.DS_Store
+.env
+.env.*
+!.env.example
+
+# Local Python reference checkout.
+/lib/mindagent/
+
+# Local upstream reference checkout.
+/third_party/grok-build/
+docs/private/
+
+# Retain maintenance scripts shipped with the vendored package.
+!/third_party/mermaid-to-svg/scripts/
+!/third_party/mermaid-to-svg/scripts/**
